@@ -4,7 +4,7 @@
 
 <img src="includes/assets/icons/webkitty.svg" width="220" alt="IBRAHIM 0750 4058639 Logo">
 
-**A modular collection of WebKit-based exploit chains for the PlayStation 4.**
+**A modular collection of IBRAHIM-based exploit chains for the PlayStation 4.**
 
 
 [Firmware Compatibility](#supported-by-this-repository)
