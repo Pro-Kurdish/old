@@ -115,16 +115,78 @@
                 </button>
             </header>
 
-            <!-- PS Button -->
-        <button id="pslogo" aria-label="Korek 0750 4058639 Jailbreak">
-                <div id="ps-logo-container" class="relative group cursor-pointer flex flex-col items-center justify-center p-8 rounded-full bg-white/5 hover:bg-white/10 transition-all duration-300 transform hover:scale-102">
-                    <svg id="ps-logo" class="w-32 h-32 transition-all duration-500 ease-in-out" viewBox="0 0 32 32" fill="#3B82F6" xmlns="http://www.w3.org/2000/svg">
-                        <g id="SVGRepo_iconCarrier">
-                            <path d="M0.69116 21.9548C-0.506476 22.7935 -0.284724 24.2384 2.44769 25.1419C5.18011 26.0455 8.35603 26.2323 11.1505 25.729C11.0707 25.729 11.3102 25.729 11.1505 25.729V22.8774L8.43588 23.8C7.39792 24.1355 6.35997 24.2194 5.32202 23.9677C4.5236 23.7161 4.68328 23.2129 5.64139 22.7935L11.1505 20.7806V17.6774L3.48565 20.4452C2.52754 20.7806 1.56943 21.2839 0.69116 21.9548ZM19.2146 9.37419V17.5097C22.4881 19.1871 25.0431 17.5097 25.0431 13.1484C25.0431 8.70323 23.5261 6.69032 19.1348 5.09677C16.8193 4.25806 14.4241 3.50323 12.0288 3V27.2387L17.6178 29V8.61935C17.6178 7.69677 17.6178 7.02581 18.2565 7.27742C19.1348 7.52903 19.2146 8.45161 19.2146 9.37419ZM29.5941 20.0258C27.2787 19.1871 24.8036 18.8516 22.4083 19.1032C21.0779 19.1906 19.8294 19.5869 18.5759 20.0258V23.2968L23.7656 21.2839C24.8036 20.9484 25.8415 20.8645 26.8795 21.1161C27.6779 21.3677 27.5182 21.871 26.5601 22.2903L18.5759 25.3935V28.5806L29.5941 24.3032C30.3925 23.9677 31.1111 23.5484 31.7499 22.8774C32.3088 22.0387 32.0692 20.8645 29.5941 20.0258Z">
-                            </path>
-                        </g>
-                    </svg>
-                </div>
+/* Subtle stitched border effect */
+    .flag-patch::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 3px dashed rgba(255, 255, 255, 0.22);
+      pointer-events: none;
+    }
+
+    .flag-patch svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="badge-wrapper">
+    <div class="flag-patch" role="img" aria-label="Circular Kurdistan Flag Badge">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <!-- Red top stripe -->
+        <rect x="0" y="0" width="200" height="67" fill="#d92b2b" />
+        <!-- White middle stripe -->
+        <rect x="0" y="67" width="200" height="66" fill="#f5f5f2" />
+        <!-- Green bottom stripe -->
+        <rect x="0" y="133" width="200" height="67" fill="#278a3c" />
+
+        <!-- 21-ray sun generated cleanly -->
+        <g id="sun-rays" fill="#f2b718" stroke="#c78f08" stroke-width="0.6"></g>
+
+        <!-- Sun center disc -->
+        <circle cx="100" cy="100" r="25" fill="#f2b718" stroke="#c78f08" stroke-width="1" />
+        <circle cx="100" cy="100" r="21" fill="none" stroke="#e2a512" stroke-width="1.2" stroke-dasharray="2 2" />
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const raysGroup = document.getElementById("sun-rays");
+      const cx = 100;
+      const cy = 100;
+      const rays = 21;
+      const innerRadius = 23;
+      const outerRadius = 54;
+      const halfBaseAngle = (Math.PI / rays) * 0.42;
+
+      for (let i = 0; i < rays; i++) {
+        // Start from top (-90 deg)
+        const angle = -Math.PI / 2 + (i * 2 * Math.PI) / rays;
+
+        const tipX = cx + outerRadius * Math.cos(angle);
+        const tipY = cy + outerRadius * Math.sin(angle);
+
+        const leftX = cx + innerRadius * Math.cos(angle - halfBaseAngle);
+        const leftY = cy + innerRadius * Math.sin(angle - halfBaseAngle);
+
+        const rightX = cx + innerRadius * Math.cos(angle + halfBaseAngle);
+        const rightY = cy + innerRadius * Math.sin(angle + halfBaseAngle);
+
+        const ray = document.createElementNS("http://www.w3.org/2000/svg", "polygon");
+        ray.setAttribute(
+          "points",
+          `${leftX.toFixed(2)},${leftY.toFixed(2)} ${tipX.toFixed(2)},${tipY.toFixed(2)} ${rightX.toFixed(2)},${rightY.toFixed(2)}`
+        );
+        raysGroup.appendChild(ray);
+      }
+    })();
+  </script>
+</body>
+</html>
             </button>
 <h3 class="text-white/70 text-lg mt-4" id="click-to-start-text"></h3>
 <p class="font-semibold mt-2 text-center" id="flavor-telegram-label" style="color: #facc15 !important; font-size: 2rem !important;">
