@@ -115,7 +115,34 @@
                 </button>
             </header>
 
-/* Subtle stitched border effect */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kurdistan Flag Badge</title>
+  <style>
+    .badge-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .flag-patch {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      overflow: hidden;
+      background-color: #ffffff;
+      box-shadow:
+        0 0 0 6px #18202c,
+        0 0 0 9px #283548,
+        0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Subtle stitched border effect */
     .flag-patch::after {
       content: "";
       position: absolute;
