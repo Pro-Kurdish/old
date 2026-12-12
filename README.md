@@ -29,11 +29,6 @@
 - **Descriptive Payload Selection:** Clear descriptions and unsupported payload loading protection.
 - **Multilingual Support:** Dynamic language switcher.
 
-### Advanced Local & Network Features
-Offers expanded functionality when hosted locally on a PC or PS4 using **[PS4-Websrv](https://github.com/ArabPixel/ps4-websrv)**:
-- **Network Scanner:** Ability to scan the local network to find the PS4.
-- **Remote Payload Delivery:** Send the available or custom payloads from any smart device directly to the PS4.
-
 ---
 
 ## Supported by this Repository
