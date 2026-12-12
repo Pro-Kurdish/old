@@ -39,6 +39,20 @@ Offers expanded functionality when hosted locally on a PC or PS4 using **[PS4-We
 ## Supported by this Repository
 
 This table indicates firmware versions for which the *current version* of this repository provides a functional and tested exploit chain.
-Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
-No file chosen
-Attach files by dragging & dropping, selecting or pasting them.
+
+| Userland | Kernel | Firmware |
+| :--- | :---: | :--- |
+| **Have A Bad Time & <br> Stack Unitialized Read** | Bpf Double Free | 4.50 - 5.07 |
+| **Bad Hoist** | sleirsgoevy's kexploit | 6.70 - 6.72 |
+| **PSFree** | Lapse | 7.00 - 9.60 |
+| **CSSFontFace** | Lapse | 7.00 - 11.02 |
+| **CSSFontFace** | Netctrl | 9.00 - 11.02 |
+| **Wobkot (Slopkit)**      | Lapse |   9.00 - 12.02 |
+| **Wobkot (Slopkit)**      | Afterglow |   9.00 - 14.02 |
+| **Slopkit**     | Lapse  |  10.00 - 12.02 |
+| **Slopkit**     | Netctrl  |  12.50 - 13.00 |
+| **Slopkit**     | Relapse  |  12.50 - 13.52 |
+| **Slopkit**     | Afterglow  |  14.00 - 14.02 |
+| **Payload Loader** | - | 5.05 - latest |
+
+
