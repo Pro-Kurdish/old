@@ -148,12 +148,17 @@
             </header>
 
 <!-- PRO-KURDISH GAMER Logo Button -->
-<button id="pslogo" aria-label="Korek 0750 4058639 Jailbreak" class="focus:outline-none">
+<button id="pslogo" type="button" aria-label="Korek 0750 4058639 Jailbreak"
+    class="focus:outline-none my-4 inline-flex items-center justify-center">
     <div id="ps-logo-container"
-        class="relative group cursor-pointer flex items-center justify-center w-60 max-w-[75vw] p-1.5 transition-all duration-300 transform hover:scale-105">
-        <img id="ps-logo" src="Pro-Kurdish.jpg" alt="PRO-KURDISH GAMER Logo"
+        class="relative group cursor-pointer flex items-center justify-center p-1.5 transition-all duration-300 transform hover:scale-105"
+        style="width: 240px; max-width: 75vw; min-height: 120px;">
+        <img id="ps-logo"
+            src="Pro-Kurdish.jpg"
+            alt="PRO-KURDISH GAMER Logo"
             class="w-full h-auto object-contain transition-all duration-500 ease-in-out"
-            style="mix-blend-mode: screen;">
+            style="display: block !important; visibility: visible !important; opacity: 1 !important; mix-blend-mode: screen;"
+            onerror="if (!this.dataset.triedAlt) { this.dataset.triedAlt = '1'; this.src = './Pro-Kurdish.jpg'; } else if (!this.dataset.triedPng) { this.dataset.triedPng = '1'; this.src = 'Pro-Kurdish.png'; } else { this.style.display = 'none'; this.insertAdjacentHTML('afterend', '<span style=&quot;color:#facc15;font-weight:bold;border:1px solid #facc15;padding:10px 14px;border-radius:8px;font-size:14px;&quot;>Logo file not found: check Pro-Kurdish.jpg</span>'); }">
     </div>
 </button>
 <h3 class="text-white/70 text-lg mt-4" id="click-to-start-text"></h3>
