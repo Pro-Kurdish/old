@@ -97,7 +97,7 @@
     <main class="mainContainer">
         <section id="initial-screen" class="relative flex flex-col items-center justify-center min-h-screen p-6 transition-opacity duration-700 opacity-100">
  <!-- Extra-Large Brand Banner -->
-<img src="Pro-Kurdish.jpg" alt="PRO-KURDISH GAMER Logo" style="display:block;width:240px;max-width:75vw;height:auto;margin:16px auto;mix-blend-mode:screen;">
+<div id="brand-banner" class="text-center mb-6 z-10">
 <h1 class="text-5xl sm:text-7xl md:text-8xl font-extrabold tracking-wide leading-tight drop-shadow-lg"
     style="font-size: clamp(3rem, 8vw, 6.5rem); color: #4ade80 !important;">
   نڤیسینگه ها ابراهیم
@@ -147,23 +147,13 @@
                 </button>
             </header>
 
-<!-- Circular Kurdistan Flag Button Badge -->
+<!-- PRO-KURDISH GAMER Logo Button -->
 <button id="pslogo" aria-label="Korek 0750 4058639 Jailbreak" class="focus:outline-none">
     <div id="ps-logo-container"
-        class="relative group cursor-pointer flex items-center justify-center w-36 h-36 rounded-full p-1.5 bg-white/5 hover:bg-white/15 ring-2 ring-white/20 hover:ring-yellow-400/70 transition-all duration-300 transform hover:scale-105 shadow-xl overflow-hidden">
-        <svg id="ps-logo" class="w-full h-full rounded-full object-cover transition-all duration-500 ease-in-out"
-            viewBox="0 0 900 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-            <!-- Red, White, Green horizontal stripes -->
-            <rect width="900" height="200" y="0" fill="#ED2024" />
-            <rect width="900" height="200" y="200" fill="#FFFFFF" />
-            <rect width="900" height="200" y="400" fill="#278E43" />
-            <!-- 21-point Golden Sun centered at (450, 300) -->
-            <g transform="translate(450,300)">
-                <polygon fill="#FEBD11"
-                    points="0,-160 15.8,-88.6 47.2,-152.9 45.7,-79.9 91.5,-131.3 71.1,-61.3 128.4,-98.8 89.2,-36.9 154.5,-56.6 98.4,-8.7 166.9,-8.7 98.4,8.7 154.5,56.6 89.2,36.9 128.4,98.8 71.1,61.3 91.5,131.3 45.7,79.9 47.2,152.9 15.8,88.6 0,160 -15.8,88.6 -47.2,152.9 -45.7,79.9 -91.5,131.3 -71.1,61.3 -128.4,98.8 -89.2,36.9 -154.5,56.6 -98.4,8.7 -166.9,8.7 -98.4,-8.7 -154.5,-56.6 -89.2,-36.9 -128.4,-98.8 -71.1,-61.3 -91.5,-131.3 -45.7,-79.9 -47.2,-152.9 -15.8,-88.6" />
-                <circle r="85" fill="#FEBD11" />
-            </g>
-        </svg>
+        class="relative group cursor-pointer flex items-center justify-center w-60 max-w-[75vw] p-1 transition-all duration-300 transform hover:scale-105">
+        <img id="ps-logo" src="Pro-Kurdish.jpg" alt="PRO-KURDISH GAMER Logo"
+            class="w-full h-auto object-contain transition-all duration-500 ease-in-out"
+            style="mix-blend-mode: screen;">
     </div>
 </button>
 <h3 class="text-white/70 text-lg mt-4" id="click-to-start-text"></h3>
