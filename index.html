@@ -61,44 +61,96 @@
         }
     </script>
 <script src="./Please wait_files/en.js.download" id="langScript"></script>
-<script>
-(function () {
-    // Change this selector to the specific container you want the logo inside
-    const targetContainer = document.querySelector(".mainContainer") || document.body;
-    if (!targetContainer || document.getElementById("logo-container")) return;
+<style id="pure-black-theme">
+    html,
+    body {
+        margin: 0 !important;
+        min-height: 100% !important;
+        background-color: #030407 !important;
+        background-image: radial-gradient(ellipse 80% 45% at 50% 0%, #0b2466 0%, #050a18 55%, #030407 100%) !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
+    }
 
-    targetContainer.style.display = "flex";
-    targetContainer.style.alignItems = "flex-start";
-    targetContainer.style.justifyContent = "space-between";
-    targetContainer.style.gap = "24px";
+    .mainContainer,
+    #initial-screen,
+    #exploit-main-screen,
+    .bg-gray-900,
+    .bg-gray-800,
+    .bg-gray-700\/60,
+    .bg-gray-700 {
+        background-color: transparent !important;
+        background-image: none !important;
+    }
 
-    const logoBox = document.createElement("div");
-    logoBox.id = "logo-container";
-    logoBox.style.flex = "0 0 clamp(220px, 26vw, 360px)";
-    logoBox.style.position = "sticky";
-    logoBox.style.top = "24px";
+    #choosejb-initial,
+    #exploit-status-panel,
+    #payloadsSection,
+    #DebugConsole,
+    .tabs {
+        border: 1px solid #222222 !important;
+    }
 
-    const img = document.createElement("img");
-    img.src = "Pro-Kurdish.jpg";
-    img.alt = "Pro-Kurdish Gamer Logo";
-    img.style.width = "100%";
-    img.style.height = "auto";
-    img.style.display = "block";
-    img.style.mixBlendMode = "screen";
+    /* Specific container on the right side of the page */
+    #page-workspace {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 24px;
+        width: 100%;
+        padding: 16px 24px;
+        box-sizing: border-box;
+    }
 
-    logoBox.appendChild(img);
-    targetContainer.appendChild(logoBox);
-})();
-</script>
+    #page-left-column {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
 
-<div id="page-layout-container">
-    <div id="main-content-container">
-        <!-- Put your existing main panels (#initial-screen, #exploit-status-panel, #payloadsSection, #DebugConsole) here -->
+    #right-logo-container {
+        flex: 0 0 clamp(220px, 26vw, 350px);
+        position: sticky;
+        top: 24px;
+        padding: 12px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: transparent;
+    }
+
+    #right-logo-container img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
+        mix-blend-mode: screen;
+        filter: drop-shadow(0 0 24px rgba(11, 36, 102, 0.6));
+    }
+
+    /* Responsive stacking below 1024px */
+    @media (max-width: 1024px) {
+        #page-workspace {
+            flex-direction: column;
+        }
+
+        #right-logo-container {
+            position: static;
+            width: 100%;
+            max-width: 280px;
+            margin: 8px auto 0;
+        }
+    }
+</style>
+
+<div id="page-workspace">
+    <div id="page-left-column">
+        <!-- Place your existing page sections (#initial-screen, #exploit-status-panel, #payloadsSection, #DebugConsole) here -->
     </div>
 
-    <aside id="logo-container" aria-label="Brand Logo">
+    <div id="right-logo-container" class="logo-panel">
         <img src="Pro-Kurdish.jpg" alt="Pro-Kurdish Gamer Logo">
-    </aside>
+    </div>
 </div>
     
 <body class="bg-gray-900 text-white">
