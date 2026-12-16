@@ -61,36 +61,96 @@
         }
     </script>
 <script src="./Please wait_files/en.js.download" id="langScript"></script>
- <style id="pure-black-theme">
-        html,
-        body {
-            margin: 0 !important;
-            min-height: 100% !important;
-            background-color: #030407 !important;
-            background-image: radial-gradient(ellipse 80% 45% at 50% 0%, #0b2466 0%, #050a18 55%, #030407 100%) !important;
-            background-repeat: no-repeat !important;
-            background-attachment: fixed !important;
-        }
+<style id="pure-black-theme">
+    html,
+    body {
+        margin: 0 !important;
+        min-height: 100% !important;
+        background-color: #030407 !important;
+        background-image: radial-gradient(ellipse 80% 45% at 50% 0%, #0b2466 0%, #050a18 55%, #030407 100%) !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
+    }
 
+    .mainContainer,
+    #initial-screen,
+    #exploit-main-screen,
+    .bg-gray-900,
+    .bg-gray-800,
+    .bg-gray-700\/60,
+    .bg-gray-700 {
+        background-color: transparent !important;
+        background-image: none !important;
+    }
+
+    #choosejb-initial,
+    #exploit-status-panel,
+    #payloadsSection,
+    #DebugConsole,
+    .tabs {
+        border: 1px solid #222222 !important;
+    }
+
+    /* Right-side logo container */
+    #pro-kurdish-logo-sidebar {
+        position: fixed;
+        top: 50%;
+        right: 24px;
+        transform: translateY(-50%);
+        width: min(26vw, 340px);
+        z-index: 40;
+        pointer-events: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #pro-kurdish-logo-sidebar img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
+        filter: drop-shadow(0 0 24px rgba(11, 36, 102, 0.55));
+    }
+
+    /* Push main content slightly left on wide screens so it doesn't overlap */
+    @media (min-width: 1100px) {
         .mainContainer,
         #initial-screen,
-        #exploit-main-screen,
-        .bg-gray-900,
-        .bg-gray-800,
-        .bg-gray-700\/60,
-        .bg-gray-700 {
-            background-color: transparent !important;
-            background-image: none !important;
+        #exploit-main-screen {
+            max-width: calc(100% - 380px) !important;
+            margin-left: 24px !important;
+            margin-right: auto !important;
         }
+    }
 
-        #choosejb-initial,
-        #exploit-status-panel,
-        #payloadsSection,
-        #DebugConsole,
-        .tabs {
-            border: 1px solid #222222 !important;
+    /* Hide or move cleanly on smaller/mobile screens */
+    @media (max-width: 1099px) {
+        #pro-kurdish-logo-sidebar {
+            position: static;
+            transform: none;
+            width: min(70vw, 260px);
+            margin: 16px auto;
         }
-    </style>
+    }
+</style>
+
+<script>
+(function () {
+    if (document.getElementById("pro-kurdish-logo-sidebar")) return;
+
+    const wrapper = document.createElement("div");
+    wrapper.id = "pro-kurdish-logo-sidebar";
+
+    const img = document.createElement("img");
+    // Replace src below with the path/URL to your logo file
+    img.src = "Pro-Kurdish.jpg";
+    img.alt = "Pro-Kurdish Gamer Logo";
+
+    wrapper.appendChild(img);
+    document.body.appendChild(wrapper);
+})();
+</script>
     
 <body class="bg-gray-900 text-white">
     <main class="mainContainer">
