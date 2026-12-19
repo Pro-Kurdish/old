@@ -147,21 +147,48 @@
             </header>
 
 <!-- Circular Kurdistan Flag Button Badge -->
-<button id="pslogo" aria-label="Korek 0750 4058639 Jailbreak" class="focus:outline-none">
+<button id="pslogo" type="button" aria-label="Korek 0750 4058639 Jailbreak" class="focus:outline-none">
     <div id="ps-logo-container"
         class="relative group cursor-pointer flex items-center justify-center w-36 h-36 rounded-full p-1.5 bg-white/5 hover:bg-white/15 ring-2 ring-white/20 hover:ring-yellow-400/70 transition-all duration-300 transform hover:scale-105 shadow-xl overflow-hidden">
         <svg id="ps-logo" class="w-full h-full rounded-full object-cover transition-all duration-500 ease-in-out"
             viewBox="0 0 900 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="pk-ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ED2024" />
+                    <stop offset="50%" stop-color="#FEBD11" />
+                    <stop offset="100%" stop-color="#278E43" />
+                </linearGradient>
+            </defs>
+
             <!-- Red, White, Green horizontal stripes -->
             <rect width="900" height="200" y="0" fill="#ED2024" />
             <rect width="900" height="200" y="200" fill="#FFFFFF" />
             <rect width="900" height="200" y="400" fill="#278E43" />
+
+            <!-- Dark badge overlay for readability -->
+            <circle cx="450" cy="300" r="265" fill="#0b0f19" fill-opacity="0.72" />
+
             <!-- 21-point Golden Sun centered at (450, 300) -->
             <g transform="translate(450,300)">
-                <polygon fill="#FEBD11"
+                <polygon fill="#FEBD11" fill-opacity="0.45"
                     points="0,-160 15.8,-88.6 47.2,-152.9 45.7,-79.9 91.5,-131.3 71.1,-61.3 128.4,-98.8 89.2,-36.9 154.5,-56.6 98.4,-8.7 166.9,-8.7 98.4,8.7 154.5,56.6 89.2,36.9 128.4,98.8 71.1,61.3 91.5,131.3 45.7,79.9 47.2,152.9 15.8,88.6 0,160 -15.8,88.6 -47.2,152.9 -45.7,79.9 -91.5,131.3 -71.1,61.3 -128.4,98.8 -89.2,36.9 -154.5,56.6 -98.4,8.7 -166.9,8.7 -98.4,-8.7 -154.5,-56.6 -89.2,-36.9 -128.4,-98.8 -71.1,-61.3 -91.5,-131.3 -45.7,-79.9 -47.2,-152.9 -15.8,-88.6" />
-                <circle r="85" fill="#FEBD11" />
+                <circle r="85" fill="#FEBD11" fill-opacity="0.35" />
             </g>
+
+            <!-- Inner border ring -->
+            <circle cx="450" cy="300" r="265" fill="none" stroke="url(#pk-ring-grad)" stroke-width="14" />
+
+            <!-- PRO-KURDISH text -->
+            <text x="450" y="292" text-anchor="middle" fill="#FFFFFF"
+                font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+                font-size="88" font-weight="900" letter-spacing="4">
+                PRO-KURDISH
+            </text>
+            <text x="450" y="368" text-anchor="middle" fill="#FEBD11"
+                font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+                font-size="54" font-weight="800" letter-spacing="14">
+                GAMER
+            </text>
         </svg>
     </div>
 </button>
