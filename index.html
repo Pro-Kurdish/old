@@ -146,7 +146,7 @@
                 </button>
             </header>
 
-<!-- PRO-KURDISH GAMER Logo Button (Cool Xbox Controller SVG) -->
+<!-- PRO-KURDISH GAMER Logo Button (Cool Xbox Controller SVG + Kurdistan Flag in Center) -->
 <button id="pslogo" type="button" aria-label="Korek 0750 4058639 Jailbreak" class="focus:outline-none">
     <div id="ps-logo-container"
         class="relative group cursor-pointer flex items-center justify-center p-1.5 transition-all duration-300 transform hover:scale-105"
@@ -184,6 +184,9 @@
                     <stop offset="0%" stop-color="#22C55E" stop-opacity="0.35" />
                     <stop offset="100%" stop-color="#020617" stop-opacity="0" />
                 </radialGradient>
+                <clipPath id="kurdistan-flag-clip">
+                    <rect x="0" y="0" width="128" height="72" rx="12" />
+                </clipPath>
                 <filter id="pk-neon" x="-25%" y="-25%" width="150%" height="150%">
                     <feGaussianBlur stdDeviation="8" result="blur" />
                     <feMerge>
@@ -227,51 +230,58 @@
             <path d="M250,185 Q325,152 400,174 Q475,152 550,185 L600,312 Q608,356 564,370 Q524,378 498,328 L470,286 L330,286 L302,328 Q276,378 236,370 Q192,356 200,312 Z"
                 fill="url(#xb-glow)" />
 
-            <!-- Top Flag Accent + Glowing Xbox Nexus Button -->
-            <g transform="translate(348, 162)">
-                <rect width="104" height="38" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2" />
-                <rect x="4" y="4" width="96" height="9" rx="4" fill="#ED2024" />
-                <rect x="4" y="25" width="96" height="9" rx="4" fill="#22C55E" />
-                <circle cx="52" cy="19" r="15" fill="#020617" stroke="#22C55E" stroke-width="2.5" />
-                <path d="M42,10 Q52,19 62,28 M62,10 Q52,19 42,28" stroke="#86EFAC" stroke-width="2.8" stroke-linecap="round" />
+            <!-- Kurdistan Flag in the Middle of the Controller -->
+            <g transform="translate(336, 174)">
+                <g clip-path="url(#kurdistan-flag-clip)">
+                    <rect width="128" height="24" y="0" fill="#ED2024" />
+                    <rect width="128" height="24" y="24" fill="#FFFFFF" />
+                    <rect width="128" height="24" y="48" fill="#278E43" />
+                    <g transform="translate(64, 36)">
+                        <polygon fill="#FEBD11"
+                            points="0,-24 2.4,-13.3 7.1,-22.9 6.9,-12 13.7,-19.7 10.7,-9.2 19.3,-14.8 13.4,-5.5 23.2,-8.5 14.8,-1.3 25,-1.3 14.8,1.3 23.2,8.5 13.4,5.5 19.3,14.8 10.7,9.2 13.7,19.7 6.9,12 7.1,22.9 2.4,13.3 0,24 -2.4,13.3 -7.1,22.9 -6.9,12 -13.7,19.7 -10.7,9.2 -19.3,14.8 -13.4,5.5 -23.2,8.5 -14.8,1.3 -25,1.3 -14.8,-1.3 -23.2,-8.5 -13.4,-5.5 -19.3,-14.8 -10.7,-9.2 -13.7,-19.7 -6.9,-12 -7.1,-22.9 -2.4,-13.3" />
+                        <circle r="11" fill="#FEBD11" />
+                    </g>
+                </g>
+                <rect width="128" height="72" rx="12" fill="none" stroke="#FDE047" stroke-width="2.5" />
             </g>
 
-            <!-- View / Share / Menu Buttons -->
-            <circle cx="366" cy="222" r="9" fill="#1e293b" stroke="#64748b" stroke-width="2" />
-            <circle cx="400" cy="244" r="9" fill="#1e293b" stroke="#22C55E" stroke-width="2" />
-            <circle cx="434" cy="222" r="9" fill="#1e293b" stroke="#64748b" stroke-width="2" />
+            <!-- Glowing Xbox Nexus Button (Centered below flag) -->
+            <g transform="translate(400, 266)">
+                <circle r="16" fill="#020617" stroke="#22C55E" stroke-width="2.5" />
+                <path d="M-9,-8 Q0,0 9,-8 M9,-8 Q0,0 -9,8" stroke="#86EFAC" stroke-width="2.8" stroke-linecap="round" />
+            </g>
 
             <!-- Left Analog Stick (Xbox Offset) -->
-            <circle cx="302" cy="236" r="34" fill="#020617" stroke="#334155" stroke-width="3" />
-            <circle cx="302" cy="236" r="24" fill="#1e293b" stroke="#22C55E" stroke-width="2" />
-            <circle cx="302" cy="236" r="12" fill="#0f172a" />
+            <circle cx="294" cy="238" r="33" fill="#020617" stroke="#334155" stroke-width="3" />
+            <circle cx="294" cy="238" r="23" fill="#1e293b" stroke="#22C55E" stroke-width="2" />
+            <circle cx="294" cy="238" r="11" fill="#0f172a" />
 
             <!-- Hybrid D-Pad -->
-            <g transform="translate(332, 286)">
-                <circle cx="28" cy="28" r="31" fill="#020617" stroke="#475569" stroke-width="2" />
+            <g transform="translate(328, 288)">
+                <circle cx="28" cy="28" r="30" fill="#020617" stroke="#475569" stroke-width="2" />
                 <rect x="19" y="5" width="18" height="46" rx="4" fill="#334155" />
                 <rect x="5" y="19" width="46" height="18" rx="4" fill="#334155" />
                 <circle cx="28" cy="28" r="7" fill="#0f172a" />
             </g>
 
             <!-- Right Analog Stick (Xbox Offset) -->
-            <circle cx="456" cy="314" r="34" fill="#020617" stroke="#334155" stroke-width="3" />
-            <circle cx="456" cy="314" r="24" fill="#1e293b" stroke="#22C55E" stroke-width="2" />
-            <circle cx="456" cy="314" r="12" fill="#0f172a" />
+            <circle cx="464" cy="314" r="33" fill="#020617" stroke="#334155" stroke-width="3" />
+            <circle cx="464" cy="314" r="23" fill="#1e293b" stroke="#22C55E" stroke-width="2" />
+            <circle cx="464" cy="314" r="11" fill="#0f172a" />
 
             <!-- Illuminated ABXY Cluster -->
             <g font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="900" text-anchor="middle" dominant-baseline="central">
-                <circle cx="528" cy="202" r="15" fill="#0f172a" stroke="#FACC15" stroke-width="2.5" />
-                <text x="528" y="202.5" fill="#FEF08A">Y</text>
+                <circle cx="534" cy="204" r="15" fill="#0f172a" stroke="#FACC15" stroke-width="2.5" />
+                <text x="534" y="204.5" fill="#FEF08A">Y</text>
 
-                <circle cx="560" cy="234" r="15" fill="#0f172a" stroke="#EF4444" stroke-width="2.5" />
-                <text x="560" y="234.5" fill="#FCA5A5">B</text>
+                <circle cx="566" cy="236" r="15" fill="#0f172a" stroke="#EF4444" stroke-width="2.5" />
+                <text x="566" y="236.5" fill="#FCA5A5">B</text>
 
-                <circle cx="496" cy="234" r="15" fill="#0f172a" stroke="#3B82F6" stroke-width="2.5" />
-                <text x="496" y="234.5" fill="#93C5FD">X</text>
+                <circle cx="502" cy="236" r="15" fill="#0f172a" stroke="#3B82F6" stroke-width="2.5" />
+                <text x="502" y="236.5" fill="#93C5FD">X</text>
 
-                <circle cx="528" cy="266" r="15" fill="#0f172a" stroke="#22C55E" stroke-width="2.5" />
-                <text x="528" y="266.5" fill="#86EFAC">A</text>
+                <circle cx="534" cy="268" r="15" fill="#0f172a" stroke="#22C55E" stroke-width="2.5" />
+                <text x="534" y="268.5" fill="#86EFAC">A</text>
             </g>
 
             <!-- Lower Banner Frame -->
