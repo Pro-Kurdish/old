@@ -146,7 +146,7 @@
                 </button>
             </header>
 
-<!-- PRO-KURDISH GAMER Logo Button (Xbox Series S Controller SVG) -->
+<!-- PRO-KURDISH GAMER Logo Button (Cool Xbox Controller SVG) -->
 <button id="pslogo" type="button" aria-label="Korek 0750 4058639 Jailbreak" class="focus:outline-none">
     <div id="ps-logo-container"
         class="relative group cursor-pointer flex items-center justify-center p-1.5 transition-all duration-300 transform hover:scale-105"
@@ -162,19 +162,28 @@
                 </linearGradient>
                 <linearGradient id="pk-metal" x1="0%" y1="0%" x2="0%" y2="100%">
                     <stop offset="0%" stop-color="#FFFFFF" />
-                    <stop offset="55%" stop-color="#D1D5DB" />
-                    <stop offset="100%" stop-color="#6B7280" />
+                    <stop offset="55%" stop-color="#E2E8F0" />
+                    <stop offset="100%" stop-color="#64748B" />
                 </linearGradient>
                 <linearGradient id="pk-gold" x1="0%" y1="0%" x2="0%" y2="100%">
                     <stop offset="0%" stop-color="#FEF08A" />
                     <stop offset="50%" stop-color="#FEBD11" />
                     <stop offset="100%" stop-color="#B45309" />
                 </linearGradient>
-                <linearGradient id="xbox-white" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stop-color="#FFFFFF" />
-                    <stop offset="70%" stop-color="#F1F5F9" />
-                    <stop offset="100%" stop-color="#CBD5E1" />
+                <linearGradient id="xb-shell" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#1E293B" />
+                    <stop offset="50%" stop-color="#0F172A" />
+                    <stop offset="100%" stop-color="#020617" />
                 </linearGradient>
+                <linearGradient id="xb-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#ED2024" />
+                    <stop offset="50%" stop-color="#FEBD11" />
+                    <stop offset="100%" stop-color="#22C55E" />
+                </linearGradient>
+                <radialGradient id="xb-glow" cx="50%" cy="45%" r="60%">
+                    <stop offset="0%" stop-color="#22C55E" stop-opacity="0.35" />
+                    <stop offset="100%" stop-color="#020617" stop-opacity="0" />
+                </radialGradient>
                 <filter id="pk-neon" x="-25%" y="-25%" width="150%" height="150%">
                     <feGaussianBlur stdDeviation="8" result="blur" />
                     <feMerge>
@@ -187,78 +196,87 @@
             <!-- Outer shield & glow -->
             <g filter="url(#pk-neon)">
                 <path d="M400 28 L468 112 L620 155 L580 285 L680 375 L540 420 L400 532 L260 420 L120 375 L220 285 L180 155 L332 112 Z"
-                    fill="#0b1018" stroke="url(#pk-rg-grad)" stroke-width="8" stroke-linejoin="round" />
+                    fill="#070b12" stroke="url(#pk-rg-grad)" stroke-width="8" stroke-linejoin="round" />
             </g>
 
             <!-- Left Wings (Red, Yellow, Green) -->
             <g>
-                <polygon points="255,215 70,105 125,190 85,195 235,255" fill="#ED2024" stroke="#0b1018" stroke-width="4" />
-                <polygon points="250,255 95,215 145,275 112,282 238,298" fill="#FEBD11" stroke="#0b1018" stroke-width="4" />
-                <polygon points="255,295 128,315 170,355 145,362 252,336" fill="#278E43" stroke="#0b1018" stroke-width="4" />
+                <polygon points="255,215 70,105 125,190 85,195 235,255" fill="#ED2024" stroke="#070b12" stroke-width="4" />
+                <polygon points="250,255 95,215 145,275 112,282 238,298" fill="#FEBD11" stroke="#070b12" stroke-width="4" />
+                <polygon points="255,295 128,315 170,355 145,362 252,336" fill="#278E43" stroke="#070b12" stroke-width="4" />
             </g>
 
             <!-- Right Wings (Red, Yellow, Green) -->
             <g>
-                <polygon points="545,215 730,105 675,190 715,195 565,255" fill="#ED2024" stroke="#0b1018" stroke-width="4" />
-                <polygon points="550,255 705,215 655,275 688,282 562,298" fill="#FEBD11" stroke="#0b1018" stroke-width="4" />
-                <polygon points="545,295 672,315 630,355 655,362 548,336" fill="#278E43" stroke="#0b1018" stroke-width="4" />
+                <polygon points="545,215 730,105 675,190 715,195 565,255" fill="#ED2024" stroke="#070b12" stroke-width="4" />
+                <polygon points="550,255 705,215 655,275 688,282 562,298" fill="#FEBD11" stroke="#070b12" stroke-width="4" />
+                <polygon points="545,295 672,315 630,355 655,362 548,336" fill="#278E43" stroke="#070b12" stroke-width="4" />
             </g>
 
             <!-- Top Crown Diamond -->
-            <polygon points="400,56 442,102 400,148 358,102" fill="url(#pk-metal)" stroke="#111827" stroke-width="4" />
+            <polygon points="400,56 442,102 400,148 358,102" fill="url(#pk-metal)" stroke="#0f172a" stroke-width="4" />
             <polygon points="400,72 426,102 400,132 374,102" fill="url(#pk-gold)" />
 
-            <!-- Xbox Series S Controller Body (Robot White) -->
-            <path d="M242,172 Q325,142 400,164 Q475,142 558,172 L612,314 Q622,368 570,384 Q524,394 500,340 L476,298 L324,298 L300,340 Q276,394 230,384 Q178,368 188,314 Z"
-                fill="url(#xbox-white)" stroke="url(#pk-rg-grad)" stroke-width="7" />
+            <!-- Cool Stealth-Carbon Xbox Controller -->
+            <g filter="url(#pk-neon)">
+                <path d="M236,174 Q320,136 400,162 Q480,136 564,174 L622,316 Q632,372 574,388 Q526,398 500,342 L474,296 L326,296 L300,342 Q274,398 226,388 Q168,372 178,316 Z"
+                    fill="url(#xb-shell)" stroke="url(#xb-rim)" stroke-width="7" />
+            </g>
 
-            <!-- Top Flag Strip & Xbox Nexus Button -->
-            <g transform="translate(352, 166)">
-                <rect width="96" height="36" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2" />
-                <rect x="2" y="2" width="92" height="10" rx="6" fill="#ED2024" />
-                <rect x="2" y="24" width="92" height="10" rx="6" fill="#278E43" />
-                <circle cx="48" cy="18" r="14" fill="#111827" stroke="#E2E8F0" stroke-width="2" />
-                <path d="M39,10 Q48,18 57,26 M57,10 Q48,18 39,26" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
+            <!-- Ambient inner glow -->
+            <path d="M250,185 Q325,152 400,174 Q475,152 550,185 L600,312 Q608,356 564,370 Q524,378 498,328 L470,286 L330,286 L302,328 Q276,378 236,370 Q192,356 200,312 Z"
+                fill="url(#xb-glow)" />
+
+            <!-- Top Flag Accent + Glowing Xbox Nexus Button -->
+            <g transform="translate(348, 162)">
+                <rect width="104" height="38" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2" />
+                <rect x="4" y="4" width="96" height="9" rx="4" fill="#ED2024" />
+                <rect x="4" y="25" width="96" height="9" rx="4" fill="#22C55E" />
+                <circle cx="52" cy="19" r="15" fill="#020617" stroke="#22C55E" stroke-width="2.5" />
+                <path d="M42,10 Q52,19 62,28 M62,10 Q52,19 42,28" stroke="#86EFAC" stroke-width="2.8" stroke-linecap="round" />
             </g>
 
             <!-- View / Share / Menu Buttons -->
-            <circle cx="368" cy="222" r="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2" />
-            <circle cx="400" cy="242" r="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2" />
-            <circle cx="432" cy="222" r="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2" />
+            <circle cx="366" cy="222" r="9" fill="#1e293b" stroke="#64748b" stroke-width="2" />
+            <circle cx="400" cy="244" r="9" fill="#1e293b" stroke="#22C55E" stroke-width="2" />
+            <circle cx="434" cy="222" r="9" fill="#1e293b" stroke="#64748b" stroke-width="2" />
 
-            <!-- Left Analog Stick (Offset Up-Left, Xbox Layout) -->
-            <circle cx="305" cy="236" r="32" fill="#1E293B" stroke="#0F172A" stroke-width="4" />
-            <circle cx="305" cy="236" r="20" fill="#334155" />
+            <!-- Left Analog Stick (Xbox Offset) -->
+            <circle cx="302" cy="236" r="34" fill="#020617" stroke="#334155" stroke-width="3" />
+            <circle cx="302" cy="236" r="24" fill="#1e293b" stroke="#22C55E" stroke-width="2" />
+            <circle cx="302" cy="236" r="12" fill="#0f172a" />
 
-            <!-- Hybrid D-Pad (Offset Down-Left, Xbox Layout) -->
+            <!-- Hybrid D-Pad -->
             <g transform="translate(332, 286)">
-                <circle cx="28" cy="28" r="30" fill="#0F172A" />
-                <rect x="19" y="4" width="18" height="48" rx="4" fill="#1E293B" />
-                <rect x="4" y="19" width="48" height="18" rx="4" fill="#1E293B" />
+                <circle cx="28" cy="28" r="31" fill="#020617" stroke="#475569" stroke-width="2" />
+                <rect x="19" y="5" width="18" height="46" rx="4" fill="#334155" />
+                <rect x="5" y="19" width="46" height="18" rx="4" fill="#334155" />
+                <circle cx="28" cy="28" r="7" fill="#0f172a" />
             </g>
 
-            <!-- Right Analog Stick (Offset Down-Right, Xbox Layout) -->
-            <circle cx="452" cy="314" r="32" fill="#1E293B" stroke="#0F172A" stroke-width="4" />
-            <circle cx="452" cy="314" r="20" fill="#334155" />
+            <!-- Right Analog Stick (Xbox Offset) -->
+            <circle cx="456" cy="314" r="34" fill="#020617" stroke="#334155" stroke-width="3" />
+            <circle cx="456" cy="314" r="24" fill="#1e293b" stroke="#22C55E" stroke-width="2" />
+            <circle cx="456" cy="314" r="12" fill="#0f172a" />
 
-            <!-- ABXY Face Buttons (Right Cluster) -->
-            <g font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" text-anchor="middle" dominant-baseline="central">
-                <circle cx="525" cy="202" r="14" fill="#1E293B" stroke="#EAB308" stroke-width="2.5" />
-                <text x="525" y="202.5" fill="#FDE047">Y</text>
+            <!-- Illuminated ABXY Cluster -->
+            <g font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="900" text-anchor="middle" dominant-baseline="central">
+                <circle cx="528" cy="202" r="15" fill="#0f172a" stroke="#FACC15" stroke-width="2.5" />
+                <text x="528" y="202.5" fill="#FEF08A">Y</text>
 
-                <circle cx="556" cy="234" r="14" fill="#1E293B" stroke="#EF4444" stroke-width="2.5" />
-                <text x="556" y="234.5" fill="#FCA5A5">B</text>
+                <circle cx="560" cy="234" r="15" fill="#0f172a" stroke="#EF4444" stroke-width="2.5" />
+                <text x="560" y="234.5" fill="#FCA5A5">B</text>
 
-                <circle cx="494" cy="234" r="14" fill="#1E293B" stroke="#3B82F6" stroke-width="2.5" />
-                <text x="494" y="234.5" fill="#93C5FD">X</text>
+                <circle cx="496" cy="234" r="15" fill="#0f172a" stroke="#3B82F6" stroke-width="2.5" />
+                <text x="496" y="234.5" fill="#93C5FD">X</text>
 
-                <circle cx="525" cy="266" r="14" fill="#1E293B" stroke="#22C55E" stroke-width="2.5" />
-                <text x="525" y="266.5" fill="#86EFAC">A</text>
+                <circle cx="528" cy="266" r="15" fill="#0f172a" stroke="#22C55E" stroke-width="2.5" />
+                <text x="528" y="266.5" fill="#86EFAC">A</text>
             </g>
 
             <!-- Lower Banner Frame -->
             <polygon points="90,355 710,355 668,425 568,425 540,486 260,486 232,425 132,425"
-                fill="#0b1018" stroke="url(#pk-rg-grad)" stroke-width="7" stroke-linejoin="round" />
+                fill="#070b12" stroke="url(#pk-rg-grad)" stroke-width="7" stroke-linejoin="round" />
 
             <!-- Main Text: PRO-KURDISH -->
             <text x="400" y="424" text-anchor="middle" fill="url(#pk-metal)" stroke="#7f1d1d" stroke-width="3"
@@ -268,7 +286,7 @@
             </text>
 
             <!-- Sub Text: GAMER -->
-            <text x="400" y="474" text-anchor="middle" fill="url(#pk-gold)" stroke="#111827" stroke-width="2.5"
+            <text x="400" y="474" text-anchor="middle" fill="url(#pk-gold)" stroke="#070b12" stroke-width="2.5"
                 paint-order="stroke fill" font-family="Impact, 'Arial Black', system-ui, sans-serif"
                 font-size="42" font-weight="900" letter-spacing="14">
                 GAMER
