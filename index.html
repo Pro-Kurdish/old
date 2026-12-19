@@ -146,7 +146,7 @@
                 </button>
             </header>
 
-<!-- PRO-KURDISH GAMER Logo Button -->
+<!-- PRO-KURDISH GAMER Logo Button (Xbox Series S Controller SVG) -->
 <button id="pslogo" type="button" aria-label="Korek 0750 4058639 Jailbreak" class="focus:outline-none">
     <div id="ps-logo-container"
         class="relative group cursor-pointer flex items-center justify-center p-1.5 transition-all duration-300 transform hover:scale-105"
@@ -169,6 +169,11 @@
                     <stop offset="0%" stop-color="#FEF08A" />
                     <stop offset="50%" stop-color="#FEBD11" />
                     <stop offset="100%" stop-color="#B45309" />
+                </linearGradient>
+                <linearGradient id="xbox-white" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#FFFFFF" />
+                    <stop offset="70%" stop-color="#F1F5F9" />
+                    <stop offset="100%" stop-color="#CBD5E1" />
                 </linearGradient>
                 <filter id="pk-neon" x="-25%" y="-25%" width="150%" height="150%">
                     <feGaussianBlur stdDeviation="8" result="blur" />
@@ -203,35 +208,53 @@
             <polygon points="400,56 442,102 400,148 358,102" fill="url(#pk-metal)" stroke="#111827" stroke-width="4" />
             <polygon points="400,72 426,102 400,132 374,102" fill="url(#pk-gold)" />
 
-            <!-- Controller Body -->
-            <path d="M250,175 Q320,145 400,162 Q480,145 550,175 L605,315 Q615,365 565,382 Q525,392 505,342 L482,295 L318,295 L295,342 Q275,392 235,382 Q185,365 195,315 Z"
-                fill="#1f2937" stroke="url(#pk-rg-grad)" stroke-width="7" />
+            <!-- Xbox Series S Controller Body (Robot White) -->
+            <path d="M242,172 Q325,142 400,164 Q475,142 558,172 L612,314 Q622,368 570,384 Q524,394 500,340 L476,298 L324,298 L300,340 Q276,394 230,384 Q178,368 188,314 Z"
+                fill="url(#xbox-white)" stroke="url(#pk-rg-grad)" stroke-width="7" />
 
-            <!-- Touchpad / Flag Emblem -->
-            <g transform="translate(342, 178)">
-                <rect width="116" height="68" rx="10" fill="#FFFFFF" stroke="#111827" stroke-width="4" />
-                <rect x="2" y="2" width="112" height="22" rx="6" fill="#ED2024" />
-                <rect x="2" y="44" width="112" height="22" rx="6" fill="#278E43" />
-                <circle cx="58" cy="34" r="14" fill="#FEBD11" />
+            <!-- Top Flag Strip & Xbox Nexus Button -->
+            <g transform="translate(352, 166)">
+                <rect width="96" height="36" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2" />
+                <rect x="2" y="2" width="92" height="10" rx="6" fill="#ED2024" />
+                <rect x="2" y="24" width="92" height="10" rx="6" fill="#278E43" />
+                <circle cx="48" cy="18" r="14" fill="#111827" stroke="#E2E8F0" stroke-width="2" />
+                <path d="M39,10 Q48,18 57,26 M57,10 Q48,18 39,26" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
             </g>
 
-            <!-- D-Pad (Left) -->
-            <g fill="#111827" stroke="#4B5563" stroke-width="2">
-                <rect x="276" y="205" width="22" height="62" rx="4" />
-                <rect x="256" y="225" width="62" height="22" rx="4" />
+            <!-- View / Share / Menu Buttons -->
+            <circle cx="368" cy="222" r="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2" />
+            <circle cx="400" cy="242" r="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2" />
+            <circle cx="432" cy="222" r="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2" />
+
+            <!-- Left Analog Stick (Offset Up-Left, Xbox Layout) -->
+            <circle cx="305" cy="236" r="32" fill="#1E293B" stroke="#0F172A" stroke-width="4" />
+            <circle cx="305" cy="236" r="20" fill="#334155" />
+
+            <!-- Hybrid D-Pad (Offset Down-Left, Xbox Layout) -->
+            <g transform="translate(332, 286)">
+                <circle cx="28" cy="28" r="30" fill="#0F172A" />
+                <rect x="19" y="4" width="18" height="48" rx="4" fill="#1E293B" />
+                <rect x="4" y="19" width="48" height="18" rx="4" fill="#1E293B" />
             </g>
 
-            <!-- Face Buttons (Right) -->
-            <circle cx="525" cy="208" r="13" fill="none" stroke="#34D399" stroke-width="4" />
-            <circle cx="556" cy="236" r="13" fill="none" stroke="#F87171" stroke-width="4" />
-            <circle cx="494" cy="236" r="13" fill="none" stroke="#F472B6" stroke-width="4" />
-            <circle cx="525" cy="264" r="13" fill="none" stroke="#60A5FA" stroke-width="4" />
+            <!-- Right Analog Stick (Offset Down-Right, Xbox Layout) -->
+            <circle cx="452" cy="314" r="32" fill="#1E293B" stroke="#0F172A" stroke-width="4" />
+            <circle cx="452" cy="314" r="20" fill="#334155" />
 
-            <!-- Analog Sticks -->
-            <circle cx="332" cy="306" r="30" fill="#111827" stroke="#ED2024" stroke-width="4" />
-            <circle cx="332" cy="306" r="18" fill="#374151" />
-            <circle cx="468" cy="306" r="30" fill="#111827" stroke="#278E43" stroke-width="4" />
-            <circle cx="468" cy="306" r="18" fill="#374151" />
+            <!-- ABXY Face Buttons (Right Cluster) -->
+            <g font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" text-anchor="middle" dominant-baseline="central">
+                <circle cx="525" cy="202" r="14" fill="#1E293B" stroke="#EAB308" stroke-width="2.5" />
+                <text x="525" y="202.5" fill="#FDE047">Y</text>
+
+                <circle cx="556" cy="234" r="14" fill="#1E293B" stroke="#EF4444" stroke-width="2.5" />
+                <text x="556" y="234.5" fill="#FCA5A5">B</text>
+
+                <circle cx="494" cy="234" r="14" fill="#1E293B" stroke="#3B82F6" stroke-width="2.5" />
+                <text x="494" y="234.5" fill="#93C5FD">X</text>
+
+                <circle cx="525" cy="266" r="14" fill="#1E293B" stroke="#22C55E" stroke-width="2.5" />
+                <text x="525" y="266.5" fill="#86EFAC">A</text>
+            </g>
 
             <!-- Lower Banner Frame -->
             <polygon points="90,355 710,355 668,425 568,425 540,486 260,486 232,425 132,425"
